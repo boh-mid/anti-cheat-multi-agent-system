@@ -9,4 +9,7 @@ media/
 alerts/
 *.jpg
 *.png
-*.jpeg
+*.jpegdb.sqlite3 
+debug.log 
+data_backup.json 
+scripts/ 
