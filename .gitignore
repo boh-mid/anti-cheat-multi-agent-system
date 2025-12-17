@@ -1,0 +1,12 @@
+# Secrets
+.env
+.env.local
+*.token
+*.key
+
+# Media files
+media/
+alerts/
+*.jpg
+*.png
+*.jpeg
