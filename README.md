@@ -258,7 +258,7 @@ Ce projet est sous licence MIT. Voir `LICENSE` pour plus de détails.
 ## 👨‍💻 Auteur
 
 **[Votre Nom]**
-- Email: votre.email@example.com
+- Email: ahmedsamti9@gmail.com
 - GitHub: [boh-mid](https://github.com/boh-mid)
 - LinkedIn: [ahmed samti](https://www.linkedin.com/in/ahmed-samti-3139992a4/)
 
